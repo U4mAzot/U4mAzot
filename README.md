@@ -84,10 +84,3 @@ I'm interested in **systems administration, DevOps and full-stack** roles.
 | [**AutomatyzacjaDodawaniaUserow**](https://github.com/U4mAzot/AutomatyzacjaDodawaniaUserow) | Bulk user onboarding from an HR CSV with secure temporary passwords | PowerShell |
 | [**ImapSyncTool**](https://github.com/U4mAzot/ImapSyncTool) · [**MailAttachmentCleaner**](https://github.com/U4mAzot/MailAttachmentCleaner) | Mailbox migration and attachment clean-up | imapsync · Python |
 | [**WalidatorHasel**](https://github.com/U4mAzot/WalidatorHasel) | Password-strength and breach-check API | Python · FastAPI |
-
-### GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=U4mAzot&show_icons=true&hide_border=true&count_private=true&theme=transparent" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=U4mAzot&layout=compact&hide_border=true&langs_count=8&theme=transparent" />
-</p>
