@@ -33,7 +33,7 @@ I'm interested in **systems administration, DevOps and full-stack** roles.
 
 **Administration & infrastructure**
 <p>
-  <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,docker,nginx,grafana,ansible,terraform,powershell&perline=16" />
+  <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,docker,nginx,grafana,ansible,terraform,powershell,githubactions&perline=16" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Windows%20Server-0078D4?style=flat-square" />
@@ -79,6 +79,7 @@ I'm interested in **systems administration, DevOps and full-stack** roles.
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**it-helpdesk-toolkit**](https://github.com/U4mAzot/it-helpdesk-toolkit) | Everyday helpdesk tasks in one PowerShell module with an interactive menu; Pester-tested in CI on Windows PowerShell 5.1 and PowerShell 7 | PowerShell · Pester · PSScriptAnalyzer · GitHub Actions |
 | [**proxmox-stack**](https://github.com/U4mAzot/proxmox-stack) | Homelab as code: web, database and monitoring containers on Proxmox | Terraform · Proxmox VE · LXC |
 | [**UptimeMonitor**](https://github.com/U4mAzot/UptimeMonitor) | HTTP / ping / TCP availability checks with alerts and CSV history | PowerShell |
 | [**AutomatyzacjaDodawaniaUserow**](https://github.com/U4mAzot/AutomatyzacjaDodawaniaUserow) | Bulk user onboarding from an HR CSV with secure temporary passwords | PowerShell |
