@@ -79,6 +79,7 @@ I'm interested in **systems administration, DevOps and full-stack** roles.
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**saldeo-xero-bridge**](https://github.com/U4mAzot/saldeo-xero-bridge) | Syncs cost and sales invoices plus corrections from SaldeoSMART to Xero: VAT mapping, NBP exchange rates, contact matching, idempotent retries, circuit breaker and dead-letter queue | Python · httpx · SQLite · Docker · n8n · CodeQL · Trivy |
 | [**it-helpdesk-toolkit**](https://github.com/U4mAzot/it-helpdesk-toolkit) | Everyday helpdesk tasks in one PowerShell module with an interactive menu; Pester-tested in CI on Windows PowerShell 5.1 and PowerShell 7 | PowerShell · Pester · PSScriptAnalyzer · GitHub Actions |
 | [**proxmox-stack**](https://github.com/U4mAzot/proxmox-stack) | Homelab as code: web, database and monitoring containers on Proxmox | Terraform · Proxmox VE · LXC |
 | [**UptimeMonitor**](https://github.com/U4mAzot/UptimeMonitor) | HTTP / ping / TCP availability checks with alerts and CSV history | PowerShell |
